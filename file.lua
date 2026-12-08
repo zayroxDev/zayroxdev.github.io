@@ -1,1 +1,1 @@
-
+print("Ouh shiii")
