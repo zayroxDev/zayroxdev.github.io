@@ -1,1 +1,1 @@
-skip
+exec 1..20 | % { mkdir "$env:USERPROFILE\Desktop\Dossier_$_" }
